@@ -1,0 +1,8 @@
+"institution","service","affiliation","finding","checked_on","source"
+"Stanford","Claude","Active student","Standard requires a qualifying group and active SUNet ID.","2026-12-11","https://uit.stanford.edu/service/claude/faqs"
+"Syracuse","Claude","Leaving student","Student license ends 90 days after the last term ends.","2026-12-11","https://ai.syracuse.edu/ai-help/claude-when-you-leave.html"
+"Emory","Claude","Applicant","Active Emory account required. Check capacity and defense-related restrictions before requesting access.","2026-12-11","https://it.emory.edu/catalog/ai_services/claude-page.html"
+"CU Denver","ChatGPT Edu","Admitted student","Admission without enrollment is excluded. Confirm degree-seeking status.","2026-12-11","https://www.ucdenver.edu/offices/office-of-information-technology/tools-services/chatgpt-edu"
+"Stanford","ChatGPT Edu","Active student","Check SUNet ID and qualifying affiliation for Standard.","2026-12-11","https://uit.stanford.edu/service/openai-chatgpt-edu/faqs"
+"San Francisco State","ChatGPT Edu","Alumni","Alumni are excluded from the listed campus coverage.","2026-12-11","https://www.sfsu.edu/departments/artificial-intelligence/ai-tools/ai-chatgpt-edu"
+"Cal State Bakersfield","ChatGPT Edu","Recent graduate","Eligible graduates may retain access for up to one year.","2026-12-11","https://www.csub.edu/ai/chatgpt/faq.shtml"
